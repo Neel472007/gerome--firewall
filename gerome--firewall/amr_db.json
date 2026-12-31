@@ -1,0 +1,67 @@
+{
+  "resistance_markers": [
+    {
+      "name": "blaKPC-2",
+      "aliases": ["blaKPC", "KPC-2", "KPC", "carbapenemase"],
+      "drug_class": "Carbapenem / Penicillin / Cephalosporin",
+      "targets": ["Ampicillin", "Ceftriaxone", "Meropenem"],
+      "sequence": "ATGTCACTCAGAGCATTCGCTCTT",
+      "ref_db": "CARD:3000085",
+      "mechanism": "Class A Carbapenemase hydrolyzing Penicillins, Cephalosporins, and Carbapenems."
+    },
+    {
+      "name": "blaCTX-M-15",
+      "aliases": ["blaCTX-M", "CTX-M-15", "CTX-M", "CTX"],
+      "drug_class": "Extended-Spectrum Cephalosporin / Penicillin",
+      "targets": ["Ampicillin", "Ceftriaxone"],
+      "sequence": "ATGGTTAAAAAATCACTGCGTCAG",
+      "ref_db": "CARD:3000237",
+      "mechanism": "Extended-Spectrum Beta-Lactamase (ESBL) conferring resistance to Penicillins and 3rd/4th gen Cephalosporins."
+    },
+    {
+      "name": "mcr-1",
+      "aliases": ["mcr-1", "mcr1", "MCR", "colistin resistance"],
+      "drug_class": "Polymyxin",
+      "targets": ["Colistin"],
+      "sequence": "ATGCAGCATACTTCTGTGTGGTAC",
+      "ref_db": "CARD:3003689",
+      "mechanism": "Phosphoethanolamine transferase modifying lipid A, conferring Colistin resistance."
+    },
+    {
+      "name": "armA",
+      "aliases": ["armA", "ArmA", "16S rRNA methyltransferase"],
+      "drug_class": "Aminoglycoside",
+      "targets": ["Amikacin"],
+      "sequence": "ATGAATCAGAATAAATCACCGGAA",
+      "ref_db": "CARD:3000347",
+      "mechanism": "16S rRNA methyltransferase conferring high-level resistance to Amikacin."
+    },
+    {
+      "name": "gyrA_S83L",
+      "aliases": ["gyrA", "S83L", "quinolone resistance"],
+      "drug_class": "Fluoroquinolone",
+      "targets": ["Ciprofloxacin"],
+      "sequence": "ATGAGCGACCTTGCGAGAGAAATT",
+      "ref_db": "CARD:3003301",
+      "mechanism": "DNA Gyrase subunit A point mutation altering Quinolone Binding Pocket."
+    },
+    {
+      "name": "fosA",
+      "aliases": ["fosA", "FosA", "fosfomycin resistance"],
+      "drug_class": "Epoxide",
+      "targets": ["Fosfomycin"],
+      "sequence": "ATGTTGCAGGGCTTATTGATCGCC",
+      "ref_db": "CARD:3002810",
+      "mechanism": "Glutathione S-transferase inactivating Fosfomycin."
+    },
+    {
+      "name": "dfrA14",
+      "aliases": ["dfrA14", "dfrA", "trimethoprim resistance"],
+      "drug_class": "Folate Pathway Inhibitor",
+      "targets": ["Trimethoprim-Sulfamethoxazole"],
+      "sequence": "ATGAAAATTTCATTAATAGCGGCC",
+      "ref_db": "CARD:3003012",
+      "mechanism": "Trimethoprim-resistant Dihydrofolate Reductase variant."
+    }
+  ]
+}
